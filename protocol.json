@@ -1,0 +1,198 @@
+{
+  "datasets": {
+    "Houston2013": {
+      "geometry": [
+        349,
+        1905
+      ],
+      "aux_modality": "LiDAR",
+      "hsi_key": "houston_hsi",
+      "aux_key": "houston_lidar",
+      "dimensions": [
+        144,
+        1,
+        15
+      ],
+      "raw_files": {
+        "hsi.mat": {
+          "sha256": "7bc47f763d4b981b4c2593d929872265f76869844befbab122ca708534116978",
+          "bytes": 165866090,
+          "key": "houston_hsi",
+          "array_sha256": "21c4ebf58ff0b94b1903584f02b1f0a9c58786914ebba61eb77a9759f9e3eabc",
+          "shape": [
+            349,
+            1905,
+            144
+          ],
+          "dtype": "uint16"
+        },
+        "aux.mat": {
+          "sha256": "58110d1ad502d4c6117359dda77b06e204da9de6cff54ef3fdec9eec2733085b",
+          "bytes": 2219486,
+          "key": "houston_lidar",
+          "array_sha256": "752301b3cc845e7cfc8964c8da970a30ba66a2c3529f07affda930b391083fa6",
+          "shape": [
+            349,
+            1905,
+            1
+          ],
+          "dtype": "float32"
+        },
+        "original_train.mat": {
+          "sha256": "fe96252a666ef21ec8e9bf334254af335ad72e943ed9e61dbe7eeb7350cc1b68",
+          "bytes": 2747,
+          "key": "train",
+          "array_sha256": "017cf8870221922b447d4d7413e618ac88c7134fa0ab18ebf55051a143d53c5d",
+          "shape": [
+            349,
+            1905
+          ],
+          "dtype": "uint8"
+        },
+        "original_test.mat": {
+          "sha256": "01c209eecc9a82e19a7d41d69c883c92ae680aca73eb42265d103ecd00da0df7",
+          "bytes": 7055,
+          "key": "test",
+          "array_sha256": "4af27434433ba2000209dc3736acb60e8aa10cbf63dbb5f1caa9e7bd21db5ed1",
+          "shape": [
+            349,
+            1905
+          ],
+          "dtype": "uint8"
+        }
+      }
+    },
+    "Trento": {
+      "geometry": [
+        166,
+        600
+      ],
+      "aux_modality": "LiDAR",
+      "hsi_key": "HSI",
+      "aux_key": "LiDAR",
+      "dimensions": [
+        63,
+        1,
+        6
+      ],
+      "raw_files": {
+        "hsi.mat": {
+          "sha256": "44a84b4fe8bab9b2f5ec11af32602436ccc97653b7ae8c3283334da7d221c053",
+          "bytes": 12021357,
+          "key": "HSI",
+          "array_sha256": "791c9620f125ac9ab83cafd229b5bd9007f7474acfa32ed66c80dd10326f464b",
+          "shape": [
+            166,
+            600,
+            63
+          ],
+          "dtype": "float32"
+        },
+        "aux.mat": {
+          "sha256": "d99347532e7b18982c9537fd4de43574dd64f9b35ccab251459e7b483ddd43df",
+          "bytes": 291983,
+          "key": "LiDAR",
+          "array_sha256": "5098d2a33d12d3174f0ba288cc6adf6c106b40dd7be68e51b1a0209318639d8f",
+          "shape": [
+            166,
+            600
+          ],
+          "dtype": "float32"
+        },
+        "original_train.mat": {
+          "sha256": "9bb7c47d168837f05effc98280b489846fd208e224f144463369e2b03bbae769",
+          "bytes": 850,
+          "key": "train",
+          "array_sha256": "c2b15d7266ce95c05d56cd7ccca722896d1fc95ad201d60b314e261f57195172",
+          "shape": [
+            166,
+            600
+          ],
+          "dtype": "uint8"
+        },
+        "original_test.mat": {
+          "sha256": "d414b6f49bc968828a2c9d15dc4695c2788ea34dd024bf54fd23c59d55df0e83",
+          "bytes": 3063,
+          "key": "test",
+          "array_sha256": "c995393c541313c78acbf2cf149f6229218f488c46b30cf65c3c6ce0522ed632",
+          "shape": [
+            166,
+            600
+          ],
+          "dtype": "uint8"
+        }
+      }
+    },
+    "Augsburg": {
+      "geometry": [
+        332,
+        485
+      ],
+      "aux_modality": "SAR",
+      "hsi_key": "data_HS_LR",
+      "aux_key": "data_SAR_HR",
+      "dimensions": [
+        180,
+        4,
+        7
+      ],
+      "raw_files": {
+        "hsi.mat": {
+          "sha256": "6146ccb08f676ee3fd38594184e06cad1f9c177b944442ccf8f86f33a1a9782d",
+          "bytes": 47832009,
+          "key": "data_HS_LR",
+          "array_sha256": "e538d6c01861eccdabc7451c2c1ae9f62394ca8568ed8e1fb2ec9b4b1d6ff7e2",
+          "shape": [
+            332,
+            485,
+            180
+          ],
+          "dtype": "uint16"
+        },
+        "aux.mat": {
+          "sha256": "f23fddf516967aa4df5f71dbfbac56fad5b8631ccb615a93e4658aa44e922090",
+          "bytes": 4875501,
+          "key": "data_SAR_HR",
+          "array_sha256": "48dbe25a1890dba7af5b4d396f751846243b38a99109e82d4a58058cc304e482",
+          "shape": [
+            332,
+            485,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "original_train.mat": {
+          "sha256": "dd1c9debda924df8addfc35b5651f8635cf2136fa200aab3edec5ba5df81d63f",
+          "bytes": 1306,
+          "key": "train",
+          "array_sha256": "4ba8cb661d4bc82f508fa0f15f42823f0b81140e9b255aa2a8b70e4e1a279b73",
+          "shape": [
+            332,
+            485
+          ],
+          "dtype": "uint8"
+        },
+        "original_test.mat": {
+          "sha256": "2d6aaf938ac0886338ef9a78ad4e11dcca6421d2afcd4ba65841e9a80a540401",
+          "bytes": 15691,
+          "key": "test",
+          "array_sha256": "6e53770725bdfc2b381a6e5844c46c5ff0debd4c5438731a6e12ecd76905a65f",
+          "shape": [
+            332,
+            485
+          ],
+          "dtype": "uint8"
+        }
+      }
+    }
+  },
+  "training": {
+    "phase_steps": 3000,
+    "batch": 64,
+    "microbatch": 16,
+    "eval_batch": 32,
+    "eval_shard": 2048,
+    "warmup": 100,
+    "save_every": 250
+  }
+}
