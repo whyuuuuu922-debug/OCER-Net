@@ -1,6 +1,6 @@
-# OCER-Net
+# REDR-Net
 
-PyTorch implementation of **OCER-Net: Class Evidence Readout for Decision Refinement in Remote Sensing Land-Cover Classification with Missing Modalities**.
+PyTorch implementation of **REDR-Net: Observation-Guided Regional Encoding and Decision Refinement for Land-Cover Classification with Missing Modalities**.
 
 ```mermaid
 graph LR
@@ -44,11 +44,11 @@ For Trento or Augsburg, replace `Houston2013` in the commands. Reissue the same 
 
 ## Citation
 
-If you use OCER-Net, cite the accompanying manuscript.
+If you use REDR-Net, cite the accompanying manuscript.
 
 ```bibtex
-@misc{ocernet,
-  title = {{OCER-Net}: Class Evidence Readout for Decision Refinement in Remote Sensing Land-Cover Classification with Missing Modalities},
+@misc{redrnet,
+  title = {{REDR-Net}: Observation-Guided Regional Encoding and Decision Refinement for Land-Cover Classification with Missing Modalities},
   note = {Manuscript}
 }
 ```
